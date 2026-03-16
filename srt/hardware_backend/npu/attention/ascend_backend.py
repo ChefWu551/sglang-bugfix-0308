@@ -344,17 +344,9 @@ class AscendAttnBackend(AttentionBackend):
         self.graph_mode = False
 
     def init_cuda_graph_state(self, max_bs: int, max_num_tokens: int):
-        # For target_verify in speculative decoding, we may temporarily extend
-        # sequence length by speculative_num_draft_tokens. Allocate enough pages
-        # to avoid block_tables overflow during cuda graph replay.
-        extra_spec_tokens = self.speculative_num_draft_tokens or 0
-        max_graph_context_len = self.max_context_len + extra_spec_tokens
         self.graph_metadata = {
             "block_tables": torch.empty(
-                (
-                    max_bs,
-                    (max_graph_context_len + self.page_size - 1) // self.page_size,
-                ),
+                (max_bs, (self.max_context_len + self.page_size - 1) // self.page_size),
                 dtype=torch.int32,
                 device=self.device,
             ),
