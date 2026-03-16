@@ -1,0 +1,262 @@
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/grammar_matcher.cc:479: Token #42123< isolate> accepted.
+[2026-03-08 09:10:33]   req=0, j=1, idx=1
+[2026-03-08 09:10:33] i=0, req=Req(rid=de730c470485408cae310a91d629c2c5, input_ids=[151644, 8948, 198, 2610, 525, 264, 10950, 6888, 25302, 13, 12712, 279, 1196, 1526, 279, 6291, 3019, 553, 3019, 13, 151645, 198, 151644, 872, 198, 4340, 2980, 358, 11625, 220, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 151645, 198, 151644, 77091, 198, 151667, 271, 151668, 271], output_ids=[90, 2303, 220, 330, 9520, 82, 788, 508, 2303, 262, 341, 414, 330, 327, 35890, 788, 330, 1654, 525, 2661, 279, 23606, 25, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 13, 2014, 11625, 369, 856, 11, 582, 1184, 311, 42123, 432], self.grammar=XGrammarGrammar(self.key_string='{"type": "object", "properties": {"steps": {"type": "array", "items": {"type": "object", "properties": {"explanation": {"type": "string"}, "output": {"type": "string"}}, "required": ["explanation", "output"], "additionalProperties": false}}, "final_answer": {"type": "string"}}, "required": ["steps", "final_answer"], "additionalProperties": false}', self.accepted_tokens=[90, 2303, 220, 330, 9520, 82, 788, 508, 2303, 262, 341, 414, 330, 327, 35890, 788, 330, 1654, 525, 2661, 279, 23606, 25, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 13, 2014, 11625, 369, 856, 11, 582, 1184, 311, 42123], self.current_token=42123), self.sampling_params=<sglang.srt.sampling.sampling_params.SamplingParams object at 0xfffa92f60910>)
+self.accepted_indices=tensor([[0, 1, 2, 3, 4, 5, 6, 7, 8]], device='npu:1', dtype=torch.int32)
+self.predict=tensor([   42123,      432,      389,      825,     3108,      315,      279,
+           23606,    10346, 16843009], device='npu:1', dtype=torch.int32)
+
+[09:10:33] /project/cpp/grammar_matcher.cc:438: Accepting token id 432, string: " it", current state:
+  ParserState(rule_id=1, sequence_id=18, element_id=8, rule_start_pos=122, sub_element_id=0)
+
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/grammar_matcher.cc:479: Token #432< it> accepted.
+[2026-03-08 09:10:33]   req=0, j=2, idx=2
+[2026-03-08 09:10:33] i=0, req=Req(rid=de730c470485408cae310a91d629c2c5, input_ids=[151644, 8948, 198, 2610, 525, 264, 10950, 6888, 25302, 13, 12712, 279, 1196, 1526, 279, 6291, 3019, 553, 3019, 13, 151645, 198, 151644, 872, 198, 4340, 2980, 358, 11625, 220, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 151645, 198, 151644, 77091, 198, 151667, 271, 151668, 271], output_ids=[90, 2303, 220, 330, 9520, 82, 788, 508, 2303, 262, 341, 414, 330, 327, 35890, 788, 330, 1654, 525, 2661, 279, 23606, 25, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 13, 2014, 11625, 369, 856, 11, 582, 1184, 311, 42123, 432, 389], self.grammar=XGrammarGrammar(self.key_string='{"type": "object", "properties": {"steps": {"type": "array", "items": {"type": "object", "properties": {"explanation": {"type": "string"}, "output": {"type": "string"}}, "required": ["explanation", "output"], "additionalProperties": false}}, "final_answer": {"type": "string"}}, "required": ["steps", "final_answer"], "additionalProperties": false}', self.accepted_tokens=[90, 2303, 220, 330, 9520, 82, 788, 508, 2303, 262, 341, 414, 330, 327, 35890, 788, 330, 1654, 525, 2661, 279, 23606, 25, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 13, 2014, 11625, 369, 856, 11, 582, 1184, 311, 42123, 432], self.current_token=432), self.sampling_params=<sglang.srt.sampling.sampling_params.SamplingParams object at 0xfffa92f60910>)
+self.accepted_indices=tensor([[0, 1, 2, 3, 4, 5, 6, 7, 8]], device='npu:1', dtype=torch.int32)
+self.predict=tensor([   42123,      432,      389,      825,     3108,      315,      279,
+           23606,    10346, 16843009], device='npu:1', dtype=torch.int32)
+
+[09:10:33] /project/cpp/grammar_matcher.cc:438: Accepting token id 389, string: " on", current state:
+  ParserState(rule_id=1, sequence_id=18, element_id=8, rule_start_pos=125, sub_element_id=0)
+
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/grammar_matcher.cc:479: Token #389< on> accepted.
+[2026-03-08 09:10:33]   req=0, j=3, idx=3
+[2026-03-08 09:10:33] i=0, req=Req(rid=de730c470485408cae310a91d629c2c5, input_ids=[151644, 8948, 198, 2610, 525, 264, 10950, 6888, 25302, 13, 12712, 279, 1196, 1526, 279, 6291, 3019, 553, 3019, 13, 151645, 198, 151644, 872, 198, 4340, 2980, 358, 11625, 220, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 151645, 198, 151644, 77091, 198, 151667, 271, 151668, 271], output_ids=[90, 2303, 220, 330, 9520, 82, 788, 508, 2303, 262, 341, 414, 330, 327, 35890, 788, 330, 1654, 525, 2661, 279, 23606, 25, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 13, 2014, 11625, 369, 856, 11, 582, 1184, 311, 42123, 432, 389, 825], self.grammar=XGrammarGrammar(self.key_string='{"type": "object", "properties": {"steps": {"type": "array", "items": {"type": "object", "properties": {"explanation": {"type": "string"}, "output": {"type": "string"}}, "required": ["explanation", "output"], "additionalProperties": false}}, "final_answer": {"type": "string"}}, "required": ["steps", "final_answer"], "additionalProperties": false}', self.accepted_tokens=[90, 2303, 220, 330, 9520, 82, 788, 508, 2303, 262, 341, 414, 330, 327, 35890, 788, 330, 1654, 525, 2661, 279, 23606, 25, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 13, 2014, 11625, 369, 856, 11, 582, 1184, 311, 42123, 432, 389], self.current_token=389), self.sampling_params=<sglang.srt.sampling.sampling_params.SamplingParams object at 0xfffa92f60910>)
+self.accepted_indices=tensor([[0, 1, 2, 3, 4, 5, 6, 7, 8]], device='npu:1', dtype=torch.int32)
+self.predict=tensor([   42123,      432,      389,      825,     3108,      315,      279,
+           23606,    10346, 16843009], device='npu:1', dtype=torch.int32)
+
+[09:10:33] /project/cpp/grammar_matcher.cc:438: Accepting token id 825, string: " one", current state:
+  ParserState(rule_id=1, sequence_id=18, element_id=8, rule_start_pos=128, sub_element_id=0)
+
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/grammar_matcher.cc:479: Token #825< one> accepted.
+[2026-03-08 09:10:33]   req=0, j=4, idx=4
+[2026-03-08 09:10:33] i=0, req=Req(rid=de730c470485408cae310a91d629c2c5, input_ids=[151644, 8948, 198, 2610, 525, 264, 10950, 6888, 25302, 13, 12712, 279, 1196, 1526, 279, 6291, 3019, 553, 3019, 13, 151645, 198, 151644, 872, 198, 4340, 2980, 358, 11625, 220, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 151645, 198, 151644, 77091, 198, 151667, 271, 151668, 271], output_ids=[90, 2303, 220, 330, 9520, 82, 788, 508, 2303, 262, 341, 414, 330, 327, 35890, 788, 330, 1654, 525, 2661, 279, 23606, 25, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 13, 2014, 11625, 369, 856, 11, 582, 1184, 311, 42123, 432, 389, 825, 3108], self.grammar=XGrammarGrammar(self.key_string='{"type": "object", "properties": {"steps": {"type": "array", "items": {"type": "object", "properties": {"explanation": {"type": "string"}, "output": {"type": "string"}}, "required": ["explanation", "output"], "additionalProperties": false}}, "final_answer": {"type": "string"}}, "required": ["steps", "final_answer"], "additionalProperties": false}', self.accepted_tokens=[90, 2303, 220, 330, 9520, 82, 788, 508, 2303, 262, 341, 414, 330, 327, 35890, 788, 330, 1654, 525, 2661, 279, 23606, 25, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 13, 2014, 11625, 369, 856, 11, 582, 1184, 311, 42123, 432, 389, 825], self.current_token=825), self.sampling_params=<sglang.srt.sampling.sampling_params.SamplingParams object at 0xfffa92f60910>)
+self.accepted_indices=tensor([[0, 1, 2, 3, 4, 5, 6, 7, 8]], device='npu:1', dtype=torch.int32)
+self.predict=tensor([   42123,      432,      389,      825,     3108,      315,      279,
+           23606,    10346, 16843009], device='npu:1', dtype=torch.int32)
+
+[09:10:33] /project/cpp/grammar_matcher.cc:438: Accepting token id 3108, string: " side", current state:
+  ParserState(rule_id=1, sequence_id=18, element_id=8, rule_start_pos=132, sub_element_id=0)
+
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/grammar_matcher.cc:479: Token #3108< side> accepted.
+[2026-03-08 09:10:33]   req=0, j=5, idx=5
+[2026-03-08 09:10:33] i=0, req=Req(rid=de730c470485408cae310a91d629c2c5, input_ids=[151644, 8948, 198, 2610, 525, 264, 10950, 6888, 25302, 13, 12712, 279, 1196, 1526, 279, 6291, 3019, 553, 3019, 13, 151645, 198, 151644, 872, 198, 4340, 2980, 358, 11625, 220, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 151645, 198, 151644, 77091, 198, 151667, 271, 151668, 271], output_ids=[90, 2303, 220, 330, 9520, 82, 788, 508, 2303, 262, 341, 414, 330, 327, 35890, 788, 330, 1654, 525, 2661, 279, 23606, 25, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 13, 2014, 11625, 369, 856, 11, 582, 1184, 311, 42123, 432, 389, 825, 3108, 315], self.grammar=XGrammarGrammar(self.key_string='{"type": "object", "properties": {"steps": {"type": "array", "items": {"type": "object", "properties": {"explanation": {"type": "string"}, "output": {"type": "string"}}, "required": ["explanation", "output"], "additionalProperties": false}}, "final_answer": {"type": "string"}}, "required": ["steps", "final_answer"], "additionalProperties": false}', self.accepted_tokens=[90, 2303, 220, 330, 9520, 82, 788, 508, 2303, 262, 341, 414, 330, 327, 35890, 788, 330, 1654, 525, 2661, 279, 23606, 25, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 13, 2014, 11625, 369, 856, 11, 582, 1184, 311, 42123, 432, 389, 825, 3108], self.current_token=3108), self.sampling_params=<sglang.srt.sampling.sampling_params.SamplingParams object at 0xfffa92f60910>)
+self.accepted_indices=tensor([[0, 1, 2, 3, 4, 5, 6, 7, 8]], device='npu:1', dtype=torch.int32)
+self.predict=tensor([   42123,      432,      389,      825,     3108,      315,      279,
+           23606,    10346, 16843009], device='npu:1', dtype=torch.int32)
+
+[09:10:33] /project/cpp/grammar_matcher.cc:438: Accepting token id 315, string: " of", current state:
+  ParserState(rule_id=1, sequence_id=18, element_id=8, rule_start_pos=137, sub_element_id=0)
+
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/grammar_matcher.cc:479: Token #315< of> accepted.
+[2026-03-08 09:10:33]   req=0, j=6, idx=6
+[2026-03-08 09:10:33] i=0, req=Req(rid=de730c470485408cae310a91d629c2c5, input_ids=[151644, 8948, 198, 2610, 525, 264, 10950, 6888, 25302, 13, 12712, 279, 1196, 1526, 279, 6291, 3019, 553, 3019, 13, 151645, 198, 151644, 872, 198, 4340, 2980, 358, 11625, 220, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 151645, 198, 151644, 77091, 198, 151667, 271, 151668, 271], output_ids=[90, 2303, 220, 330, 9520, 82, 788, 508, 2303, 262, 341, 414, 330, 327, 35890, 788, 330, 1654, 525, 2661, 279, 23606, 25, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 13, 2014, 11625, 369, 856, 11, 582, 1184, 311, 42123, 432, 389, 825, 3108, 315, 279], self.grammar=XGrammarGrammar(self.key_string='{"type": "object", "properties": {"steps": {"type": "array", "items": {"type": "object", "properties": {"explanation": {"type": "string"}, "output": {"type": "string"}}, "required": ["explanation", "output"], "additionalProperties": false}}, "final_answer": {"type": "string"}}, "required": ["steps", "final_answer"], "additionalProperties": false}', self.accepted_tokens=[90, 2303, 220, 330, 9520, 82, 788, 508, 2303, 262, 341, 414, 330, 327, 35890, 788, 330, 1654, 525, 2661, 279, 23606, 25, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 13, 2014, 11625, 369, 856, 11, 582, 1184, 311, 42123, 432, 389, 825, 3108, 315], self.current_token=315), self.sampling_params=<sglang.srt.sampling.sampling_params.SamplingParams object at 0xfffa92f60910>)
+self.accepted_indices=tensor([[0, 1, 2, 3, 4, 5, 6, 7, 8]], device='npu:1', dtype=torch.int32)
+self.predict=tensor([   42123,      432,      389,      825,     3108,      315,      279,
+           23606,    10346, 16843009], device='npu:1', dtype=torch.int32)
+
+[09:10:33] /project/cpp/grammar_matcher.cc:438: Accepting token id 279, string: " the", current state:
+  ParserState(rule_id=1, sequence_id=18, element_id=8, rule_start_pos=140, sub_element_id=0)
+
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/grammar_matcher.cc:479: Token #279< the> accepted.
+[2026-03-08 09:10:33]   req=0, j=7, idx=7
+[2026-03-08 09:10:33] i=0, req=Req(rid=de730c470485408cae310a91d629c2c5, input_ids=[151644, 8948, 198, 2610, 525, 264, 10950, 6888, 25302, 13, 12712, 279, 1196, 1526, 279, 6291, 3019, 553, 3019, 13, 151645, 198, 151644, 872, 198, 4340, 2980, 358, 11625, 220, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 151645, 198, 151644, 77091, 198, 151667, 271, 151668, 271], output_ids=[90, 2303, 220, 330, 9520, 82, 788, 508, 2303, 262, 341, 414, 330, 327, 35890, 788, 330, 1654, 525, 2661, 279, 23606, 25, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 13, 2014, 11625, 369, 856, 11, 582, 1184, 311, 42123, 432, 389, 825, 3108, 315, 279, 23606], self.grammar=XGrammarGrammar(self.key_string='{"type": "object", "properties": {"steps": {"type": "array", "items": {"type": "object", "properties": {"explanation": {"type": "string"}, "output": {"type": "string"}}, "required": ["explanation", "output"], "additionalProperties": false}}, "final_answer": {"type": "string"}}, "required": ["steps", "final_answer"], "additionalProperties": false}', self.accepted_tokens=[90, 2303, 220, 330, 9520, 82, 788, 508, 2303, 262, 341, 414, 330, 327, 35890, 788, 330, 1654, 525, 2661, 279, 23606, 25, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 13, 2014, 11625, 369, 856, 11, 582, 1184, 311, 42123, 432, 389, 825, 3108, 315, 279], self.current_token=279), self.sampling_params=<sglang.srt.sampling.sampling_params.SamplingParams object at 0xfffa92f60910>)
+self.accepted_indices=tensor([[0, 1, 2, 3, 4, 5, 6, 7, 8]], device='npu:1', dtype=torch.int32)
+self.predict=tensor([   42123,      432,      389,      825,     3108,      315,      279,
+           23606,    10346, 16843009], device='npu:1', dtype=torch.int32)
+
+[09:10:33] /project/cpp/grammar_matcher.cc:438: Accepting token id 23606, string: " equation", current state:
+  ParserState(rule_id=1, sequence_id=18, element_id=8, rule_start_pos=144, sub_element_id=0)
+
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/grammar_matcher.cc:479: Token #23606< equation> accepted.
+[2026-03-08 09:10:33]   req=0, j=8, idx=8
+[2026-03-08 09:10:33] i=0, req=Req(rid=de730c470485408cae310a91d629c2c5, input_ids=[151644, 8948, 198, 2610, 525, 264, 10950, 6888, 25302, 13, 12712, 279, 1196, 1526, 279, 6291, 3019, 553, 3019, 13, 151645, 198, 151644, 872, 198, 4340, 2980, 358, 11625, 220, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 151645, 198, 151644, 77091, 198, 151667, 271, 151668, 271], output_ids=[90, 2303, 220, 330, 9520, 82, 788, 508, 2303, 262, 341, 414, 330, 327, 35890, 788, 330, 1654, 525, 2661, 279, 23606, 25, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 13, 2014, 11625, 369, 856, 11, 582, 1184, 311, 42123, 432, 389, 825, 3108, 315, 279, 23606, 10346], self.grammar=XGrammarGrammar(self.key_string='{"type": "object", "properties": {"steps": {"type": "array", "items": {"type": "object", "properties": {"explanation": {"type": "string"}, "output": {"type": "string"}}, "required": ["explanation", "output"], "additionalProperties": false}}, "final_answer": {"type": "string"}}, "required": ["steps", "final_answer"], "additionalProperties": false}', self.accepted_tokens=[90, 2303, 220, 330, 9520, 82, 788, 508, 2303, 262, 341, 414, 330, 327, 35890, 788, 330, 1654, 525, 2661, 279, 23606, 25, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 13, 2014, 11625, 369, 856, 11, 582, 1184, 311, 42123, 432, 389, 825, 3108, 315, 279, 23606], self.current_token=23606), self.sampling_params=<sglang.srt.sampling.sampling_params.SamplingParams object at 0xfffa92f60910>)
+self.accepted_indices=tensor([[0, 1, 2, 3, 4, 5, 6, 7, 8]], device='npu:1', dtype=torch.int32)
+self.predict=tensor([   42123,      432,      389,      825,     3108,      315,      279,
+           23606,    10346, 16843009], device='npu:1', dtype=torch.int32)
+
+[09:10:33] /project/cpp/grammar_matcher.cc:438: Accepting token id 10346, string: ".\",\n", current state:
+  ParserState(rule_id=1, sequence_id=18, element_id=8, rule_start_pos=153, sub_element_id=0)
+
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:53: The rule 1: basic_string_sub is completed, trying to complete its parent states.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 4: root_prop_0_additional predict the new rule 3: root_prop_0_additional_part_0.
+[09:10:33] /project/cpp/grammar_matcher.cc:479: Token #10346<.\",\n> accepted.
+[2026-03-08 09:10:33] accept_length before clone: tensor([8], device='npu:1', dtype=torch.int32)
+[2026-03-08 09:10:33] accept_length after clone: tensor([8], device='npu:1', dtype=torch.int32)
+[2026-03-08 09:10:33] ------ get_src_tgt_cache_loc --------
+[09:10:33] /project/cpp/grammar_matcher.cc:438: Accepting token id 414, string: "     ", current state:
+  ParserState(rule_id=3, sequence_id=35, element_id=17, rule_start_pos=155, sub_element_id=0)
+
+[09:10:33] /project/cpp/grammar_matcher.cc:479: Token #414<     > accepted.
+[09:10:33] /project/cpp/grammar_matcher.cc:438: Accepting token id 330, string: " \"", current state:
+  ParserState(rule_id=3, sequence_id=35, element_id=17, rule_start_pos=155, sub_element_id=0)
+
+[09:10:33] /project/cpp/grammar_matcher.cc:479: Token #330< \"> accepted.
+[09:10:33] /project/cpp/grammar_matcher.cc:438: Accepting token id 3006, string: "output", current state:
+  ParserState(rule_id=3, sequence_id=35, element_id=20, rule_start_pos=155, sub_element_id=0)
+
+[09:10:33] /project/cpp/grammar_matcher.cc:479: Token #3006<output> accepted.
+[09:10:33] /project/cpp/grammar_matcher.cc:438: Accepting token id 788, string: "\":", current state:
+  ParserState(rule_id=3, sequence_id=35, element_id=18, rule_start_pos=155, sub_element_id=0)
+
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 3: root_prop_0_additional_part_0 predict the new rule 2: basic_string.
+[09:10:33] /project/cpp/grammar_matcher.cc:479: Token #788<\":> accepted.
+[09:10:33] /project/cpp/grammar_matcher.cc:438: Accepting token id 330, string: " \"", current state:
+  ParserState(rule_id=3, sequence_id=35, element_id=22, rule_start_pos=155, sub_element_id=0)
+  ParserState(rule_id=2, sequence_id=25, element_id=14, rule_start_pos=172, sub_element_id=0)
+
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 3: root_prop_0_additional_part_0 predict the new rule 2: basic_string.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 2: basic_string predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/grammar_matcher.cc:479: Token #330< \"> accepted.
+[09:10:33] /project/cpp/grammar_matcher.cc:438: Accepting token id 8304, string: "Step", current state:
+  ParserState(rule_id=1, sequence_id=18, element_id=8, rule_start_pos=174, sub_element_id=0)
+
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/grammar_matcher.cc:479: Token #8304<Step> accepted.
+[09:10:33] /project/cpp/grammar_matcher.cc:438: Accepting token id 220, string: " ", current state:
+  ParserState(rule_id=1, sequence_id=18, element_id=8, rule_start_pos=178, sub_element_id=0)
+
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/grammar_matcher.cc:479: Token #220< > accepted.
+[09:10:33] /project/cpp/grammar_matcher.cc:438: Accepting token id 16, string: "1", current state:
+  ParserState(rule_id=1, sequence_id=18, element_id=8, rule_start_pos=179, sub_element_id=0)
+
+[09:10:33] /project/cpp/earley_parser.cc:480: The rule 1: basic_string_sub predict the new rule 1: basic_string_sub.
+[09:10:33] /project/cpp/grammar_matcher.cc:479: Token #16<1> accepted.
+[2026-03-08 09:10:33] before ------------------ 
+[2026-03-08 09:10:33] self.predict: tensor([  1, 219, 220, 221, 222, 223, 224, 225, 226,   0], device='npu:1',
+       dtype=torch.int32)
+[2026-03-08 09:10:33] self.accept_index: [[-1, -1, -1, -1, -1, -1, -1, -1, -1]]
+[2026-03-08 09:10:33] self.accept_length: tensor([227], device='npu:1', dtype=torch.int32)
+[2026-03-08 09:10:33] self.candidates: [[10346, 414, 330, 3006, 788, 330, 8304, 220, 16]]
+[2026-03-08 09:10:33] self.retrive_index: [[0, 1, 2, 3, 4, 5, 6, 7, 8]]
+[2026-03-08 09:10:33] self.retrive_next_token: [[1, 2, 3, 4, 5, 6, 7, 8, -1]]
+[2026-03-08 09:10:33] self.target_predict: [[414, 330, 1311, 788, 330, 8304, 220, 16, 25]]
+[2026-03-08 09:10:33] after ------------------ 
+[2026-03-08 09:10:33] self.predict: tensor([ 414,  330, 1311,  221,  222,  223,  224,  225,  226,    0],
+       device='npu:1', dtype=torch.int32)
+[2026-03-08 09:10:33] self.accept_index: [[0, 1, 2, -1, -1, -1, -1, -1, -1]]
+[2026-03-08 09:10:33] self.accept_length: tensor([2], device='npu:1', dtype=torch.int32)
+[2026-03-08 09:10:33] self.candidates: [[10346, 414, 330, 3006, 788, 330, 8304, 220, 16]]
+[2026-03-08 09:10:33] self.retrive_index: [[0, 1, 2, 3, 4, 5, 6, 7, 8]]
+[2026-03-08 09:10:33] self.retrive_next_token: [[1, 2, 3, 4, 5, 6, 7, 8, -1]]
+[2026-03-08 09:10:33] self.target_predict: [[414, 330, 1311, 788, 330, 8304, 220, 16, 25]]
+[2026-03-08 09:10:33] 
+[2026-03-08 09:10:33] after greedy verify: tensor([2], device='npu:1', dtype=torch.int32)
+[2026-03-08 09:10:33] 
+===== ENTER _fill_requests =====
+[2026-03-08 09:10:33] accept_length: [2]
+[2026-03-08 09:10:33] accepted_indices (raw tensor): tensor([[ 0,  1,  2, -1, -1, -1, -1, -1, -1]], device='npu:1',
+       dtype=torch.int32)
+[2026-03-08 09:10:33] predict: [414, 330, 1311, 221, 222, 223, 224, 225, 226, 0]
+[2026-03-08 09:10:33]   req=0, j=0, idx=0
+[2026-03-08 09:10:33] i=0, req=Req(rid=de730c470485408cae310a91d629c2c5, input_ids=[151644, 8948, 198, 2610, 525, 264, 10950, 6888, 25302, 13, 12712, 279, 1196, 1526, 279, 6291, 3019, 553, 3019, 13, 151645, 198, 151644, 872, 198, 4340, 2980, 358, 11625, 220, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 151645, 198, 151644, 77091, 198, 151667, 271, 151668, 271], output_ids=[90, 2303, 220, 330, 9520, 82, 788, 508, 2303, 262, 341, 414, 330, 327, 35890, 788, 330, 1654, 525, 2661, 279, 23606, 25, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 13, 2014, 11625, 369, 856, 11, 582, 1184, 311, 42123, 432, 389, 825, 3108, 315, 279, 23606, 10346, 414], self.grammar=XGrammarGrammar(self.key_string='{"type": "object", "properties": {"steps": {"type": "array", "items": {"type": "object", "properties": {"explanation": {"type": "string"}, "output": {"type": "string"}}, "required": ["explanation", "output"], "additionalProperties": false}}, "final_answer": {"type": "string"}}, "required": ["steps", "final_answer"], "additionalProperties": false}', self.accepted_tokens=[90, 2303, 220, 330, 9520, 82, 788, 508, 2303, 262, 341, 414, 330, 327, 35890, 788, 330, 1654, 525, 2661, 279, 23606, 25, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 13, 2014, 11625, 369, 856, 11, 582, 1184, 311, 42123, 432, 389, 825, 3108, 315, 279, 23606, 10346], self.current_token=tensor(16)), self.sampling_params=<sglang.srt.sampling.sampling_params.SamplingParams object at 0xfffa92f60910>)
+self.accepted_indices=tensor([[ 0,  1,  2, -1, -1, -1, -1, -1, -1]], device='npu:1',
+       dtype=torch.int32)
+self.predict=tensor([ 414,  330, 1311,  221,  222,  223,  224,  225,  226,    0],
+       device='npu:1', dtype=torch.int32)
+
+[09:10:33] /project/cpp/grammar_matcher.cc:438: Accepting token id 414, string: "     ", current state:
+  ParserState(rule_id=3, sequence_id=35, element_id=17, rule_start_pos=155, sub_element_id=0)
+
+[09:10:33] /project/cpp/grammar_matcher.cc:479: Token #414<     > accepted.
+[2026-03-08 09:10:33]   req=0, j=1, idx=1
+[2026-03-08 09:10:33] i=0, req=Req(rid=de730c470485408cae310a91d629c2c5, input_ids=[151644, 8948, 198, 2610, 525, 264, 10950, 6888, 25302, 13, 12712, 279, 1196, 1526, 279, 6291, 3019, 553, 3019, 13, 151645, 198, 151644, 872, 198, 4340, 2980, 358, 11625, 220, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 151645, 198, 151644, 77091, 198, 151667, 271, 151668, 271], output_ids=[90, 2303, 220, 330, 9520, 82, 788, 508, 2303, 262, 341, 414, 330, 327, 35890, 788, 330, 1654, 525, 2661, 279, 23606, 25, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 13, 2014, 11625, 369, 856, 11, 582, 1184, 311, 42123, 432, 389, 825, 3108, 315, 279, 23606, 10346, 414, 330], self.grammar=XGrammarGrammar(self.key_string='{"type": "object", "properties": {"steps": {"type": "array", "items": {"type": "object", "properties": {"explanation": {"type": "string"}, "output": {"type": "string"}}, "required": ["explanation", "output"], "additionalProperties": false}}, "final_answer": {"type": "string"}}, "required": ["steps", "final_answer"], "additionalProperties": false}', self.accepted_tokens=[90, 2303, 220, 330, 9520, 82, 788, 508, 2303, 262, 341, 414, 330, 327, 35890, 788, 330, 1654, 525, 2661, 279, 23606, 25, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 13, 2014, 11625, 369, 856, 11, 582, 1184, 311, 42123, 432, 389, 825, 3108, 315, 279, 23606, 10346, 414], self.current_token=414), self.sampling_params=<sglang.srt.sampling.sampling_params.SamplingParams object at 0xfffa92f60910>)
+self.accepted_indices=tensor([[ 0,  1,  2, -1, -1, -1, -1, -1, -1]], device='npu:1',
+       dtype=torch.int32)
+self.predict=tensor([ 414,  330, 1311,  221,  222,  223,  224,  225,  226,    0],
+       device='npu:1', dtype=torch.int32)
+
+[09:10:33] /project/cpp/grammar_matcher.cc:438: Accepting token id 330, string: " \"", current state:
+  ParserState(rule_id=3, sequence_id=35, element_id=17, rule_start_pos=155, sub_element_id=0)
+
+[09:10:33] /project/cpp/grammar_matcher.cc:479: Token #330< \"> accepted.
+[2026-03-08 09:10:33]   req=0, j=2, idx=2
+[2026-03-08 09:10:33] i=0, req=Req(rid=de730c470485408cae310a91d629c2c5, input_ids=[151644, 8948, 198, 2610, 525, 264, 10950, 6888, 25302, 13, 12712, 279, 1196, 1526, 279, 6291, 3019, 553, 3019, 13, 151645, 198, 151644, 872, 198, 4340, 2980, 358, 11625, 220, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 151645, 198, 151644, 77091, 198, 151667, 271, 151668, 271], output_ids=[90, 2303, 220, 330, 9520, 82, 788, 508, 2303, 262, 341, 414, 330, 327, 35890, 788, 330, 1654, 525, 2661, 279, 23606, 25, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 13, 2014, 11625, 369, 856, 11, 582, 1184, 311, 42123, 432, 389, 825, 3108, 315, 279, 23606, 10346, 414, 330, 1311], self.grammar=XGrammarGrammar(self.key_string='{"type": "object", "properties": {"steps": {"type": "array", "items": {"type": "object", "properties": {"explanation": {"type": "string"}, "output": {"type": "string"}}, "required": ["explanation", "output"], "additionalProperties": false}}, "final_answer": {"type": "string"}}, "required": ["steps", "final_answer"], "additionalProperties": false}', self.accepted_tokens=[90, 2303, 220, 330, 9520, 82, 788, 508, 2303, 262, 341, 414, 330, 327, 35890, 788, 330, 1654, 525, 2661, 279, 23606, 25, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 13, 2014, 11625, 369, 856, 11, 582, 1184, 311, 42123, 432, 389, 825, 3108, 315, 279, 23606, 10346, 414, 330], self.current_token=330), self.sampling_params=<sglang.srt.sampling.sampling_params.SamplingParams object at 0xfffa92f60910>)
+self.accepted_indices=tensor([[ 0,  1,  2, -1, -1, -1, -1, -1, -1]], device='npu:1',
+       dtype=torch.int32)
+self.predict=tensor([ 414,  330, 1311,  221,  222,  223,  224,  225,  226,    0],
+       device='npu:1', dtype=torch.int32)
+
+[09:10:33] /project/cpp/grammar_matcher.cc:438: Accepting token id 1311, string: "action", current state:
+  ParserState(rule_id=3, sequence_id=35, element_id=20, rule_start_pos=155, sub_element_id=0)
+
+[09:10:33] /project/cpp/grammar_matcher.cc:467: Token #1311<action> rejected at position 0, char a
+[2026-03-08 09:10:33] i=0, req=Req(rid=de730c470485408cae310a91d629c2c5, input_ids=[151644, 8948, 198, 2610, 525, 264, 10950, 6888, 25302, 13, 12712, 279, 1196, 1526, 279, 6291, 3019, 553, 3019, 13, 151645, 198, 151644, 872, 198, 4340, 2980, 358, 11625, 220, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 151645, 198, 151644, 77091, 198, 151667, 271, 151668, 271], output_ids=[90, 2303, 220, 330, 9520, 82, 788, 508, 2303, 262, 341, 414, 330, 327, 35890, 788, 330, 1654, 525, 2661, 279, 23606, 25, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 13, 2014, 11625, 369, 856, 11, 582, 1184, 311, 42123, 432, 389, 825, 3108, 315, 279, 23606, 10346, 414, 330, 1311], self.grammar=XGrammarGrammar(self.key_string='{"type": "object", "properties": {"steps": {"type": "array", "items": {"type": "object", "properties": {"explanation": {"type": "string"}, "output": {"type": "string"}}, "required": ["explanation", "output"], "additionalProperties": false}}, "final_answer": {"type": "string"}}, "required": ["steps", "final_answer"], "additionalProperties": false}', self.accepted_tokens=[90, 2303, 220, 330, 9520, 82, 788, 508, 2303, 262, 341, 414, 330, 327, 35890, 788, 330, 1654, 525, 2661, 279, 23606, 25, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 13, 2014, 11625, 369, 856, 11, 582, 1184, 311, 42123, 432, 389, 825, 3108, 315, 279, 23606, 10346, 414, 330], self.current_token=1311), self.sampling_params=<sglang.srt.sampling.sampling_params.SamplingParams object at 0xfffa92f60910>)
+self.accepted_indices=tensor([[ 0,  1,  2, -1, -1, -1, -1, -1, -1]], device='npu:1',
+       dtype=torch.int32)
+self.predict=tensor([ 414,  330, 1311,  221,  222,  223,  224,  225,  226,    0],
+       device='npu:1', dtype=torch.int32)
+
+[2026-03-08 09:10:33] Scheduler hit an exception: Traceback (most recent call last):
+  File "/usr/local/python3.11.14/lib/python3.11/site-packages/sglang/srt/managers/scheduler.py", line 3017, in run_scheduler_process
+    scheduler.event_loop_normal()
+  File "/usr/local/python3.11.14/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.11.14/lib/python3.11/site-packages/sglang/srt/managers/scheduler.py", line 1123, in event_loop_normal
+    result = self.run_batch(batch)
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.11.14/lib/python3.11/site-packages/sglang/srt/managers/scheduler.py", line 2337, in run_batch
+    batch_result = self.model_worker.forward_batch_generation(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.11.14/lib/python3.11/site-packages/sglang/srt/speculative/ngram_worker.py", line 291, in forward_batch_generation
+    logits_output, next_token_ids, num_accepted_tokens = verify_input.verify(
+                                                         ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.11.14/lib/python3.11/site-packages/sglang/srt/speculative/ngram_info.py", line 509, in verify
+    self._fill_requests(batch, logits_output)
+  File "/usr/local/python3.11.14/lib/python3.11/site-packages/sglang/srt/speculative/ngram_info.py", line 216, in _fill_requests
+    raise e
+  File "/usr/local/python3.11.14/lib/python3.11/site-packages/sglang/srt/speculative/ngram_info.py", line 207, in _fill_requests
+    req.grammar.accept_token(id)
+  File "/usr/local/python3.11.14/lib/python3.11/site-packages/sglang/srt/constrained/xgrammar_backend.py", line 79, in accept_token
+    raise ValueError(
+ValueError: Tokens not accepted: 1311
+Accepted tokens: [90, 2303, 220, 330, 9520, 82, 788, 508, 2303, 262, 341, 414, 330, 327, 35890, 788, 330, 1654, 525, 2661, 279, 23606, 25, 220, 23, 87, 488, 220, 22, 284, 481, 17, 18, 13, 2014, 11625, 369, 856, 11, 582, 1184, 311, 42123, 432, 389, 825, 3108, 315, 279, 23606, 10346, 414, 330]
+Key string: {"type": "object", "properties": {"steps": {"type": "array", "items": {"type": "object", "properties": {"explanation": {"type": "string"}, "output": {"type": "string"}}, "required": ["explanation", "output"], "additionalProperties": false}}, "final_answer": {"type": "string"}}, "required": ["steps", "final_answer"], "additionalProperties": false}
+
+[2026-03-08 09:10:33] SIGQUIT received. signum=None, frame=None. It usually means one child failed.
+Killed

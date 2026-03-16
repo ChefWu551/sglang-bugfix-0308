@@ -1,0 +1,28 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Qwen3-14B",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "/usr/local/python3.11.14/lib/python3.11/site-packages/sglang/launch_server.py",
+            "console": "integratedTerminal",
+            "justMyCode": false,
+            "args": [
+                "--model-path","/model/Qwen3-0.6B",
+                "--trust-remote-code",
+                "--attention-backend","ascend",
+                "--disable-radix-cache", 
+                "--mem-fraction-static" ,"0.9",
+                "--tp-size", "1",
+                "--host", "0.0.0.0", 
+                "--port", "8898",
+                "--cuda-graph-max-bs", "8",
+                "--base-gpu-id", "1",
+                "--speculative-algorithm", "SUFFIX",
+                "--speculative-num-draft-tokens", "9",
+                "--max-running-requests", "4"
+            ]
+        }
+    ]
+}
